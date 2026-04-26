@@ -9,3 +9,6 @@ tensorboard>=2.14.0
 pyyaml>=6.0
 tqdm>=4.65.0
 medmnist
+anthropic>=0.40.0
+gradio>=4.0.0
+python-dotenv>=1.0.0
